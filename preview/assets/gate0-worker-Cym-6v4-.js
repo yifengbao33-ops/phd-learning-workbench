@@ -1,1 +1,0 @@
-(function(){self.onmessage=e=>{self.postMessage({pong:e.data?.ping||null,workerOk:!0,timestamp:Date.now()})}})();

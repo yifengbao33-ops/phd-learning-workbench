@@ -1,1 +1,0 @@
-function e(){return{ok:!0,loadedAt:new Date().toISOString(),note:`Dynamic ESM lazy chunk loaded cleanly from multi-file build.`}}export{e as describeLazyChunk};
